@@ -18,6 +18,7 @@
 add_subdirectory(drivers   ${CMAKE_CURRENT_BINARY_DIR}/drivers)
 add_subdirectory(algorithm ${CMAKE_CURRENT_BINARY_DIR}/algorithm)
 add_subdirectory(modules   ${CMAKE_CURRENT_BINARY_DIR}/modules)
+add_subdirectory(services  ${CMAKE_CURRENT_BINARY_DIR}/services)
 add_subdirectory(topic     ${CMAKE_CURRENT_BINARY_DIR}/topic)
 add_subdirectory(cmd       ${CMAKE_CURRENT_BINARY_DIR}/cmd)
 add_subdirectory(shell     ${CMAKE_CURRENT_BINARY_DIR}/shell)

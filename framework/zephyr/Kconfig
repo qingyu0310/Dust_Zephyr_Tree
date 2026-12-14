@@ -5,6 +5,7 @@
 rsource "../drivers/Kconfig"
 rsource "../algorithm/Kconfig"
 rsource "../modules/Kconfig"
+rsource "../services/Kconfig"
 rsource "../topic/Kconfig"
 rsource "../cmd/Kconfig"
 rsource "../shell/Kconfig"
